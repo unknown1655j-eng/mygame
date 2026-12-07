@@ -1,0 +1,26 @@
+
+
+
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Game</title>
+<style>
+body{font-family:Arial;text-align:center;background:#111;color:white;margin-top:50px}
+button{font-size:24px;padding:15px 30px;background:#;border:none;border-radius:10px}
+#score{font-size:40px;color:#}
+</style>
+</head>
+<body>
+<h1>🎮 My Game</h1>
+<p>Score: <span id="score">0</span></p>
+<button onclick="add()">TAP KARO</button>
+<script>
+let s=0;
+function add(){s++;document.getElementById('score').innerText=s;}
+</script>
+</body>
+</html>
